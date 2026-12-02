@@ -1,0 +1,12 @@
+# Test output: round-trip copies of mods and game assets - never commit these
+tests/out/
+
+# Mod / game data used for local testing
+*.i3d
+*.i3d.shapes
+*.dds
+*.mb
+*.ma
+
+__pycache__/
+*.pyc

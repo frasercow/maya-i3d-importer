@@ -10,7 +10,7 @@ import re
 import shutil
 import sys
 
-sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "scripts"))
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "modules", "giants_i3d_importer", "scripts"))
 from giants_i3d_importer import i3d_document  # noqa: E402
 
 xml_src, shapes_src, out_dir = sys.argv[1:4]

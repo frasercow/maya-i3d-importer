@@ -8,7 +8,7 @@ import maya.cmds as cmds
 import maya.utils
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-sys.path.insert(0, os.path.join(HERE, "..", "scripts"))
+sys.path.insert(0, os.path.join(HERE, "..", "modules", "giants_i3d_importer", "scripts"))
 
 
 def run():
@@ -68,7 +68,7 @@ def run():
                     len(msg), msg.count("\n") + 1, max(len(x) for x in msg.split("\n"))))
                 return "OK"
             cmds.confirmDialog = fake_dialog
-            cmds.loadPlugin(os.path.join(HERE, "..", "plug-ins", "giantsI3DImport.py"))
+            cmds.loadPlugin(os.path.join(HERE, "..", "modules", "giants_i3d_importer", "plug-ins", "giantsI3DImport.py"))
             log("START translator")
             cmds.file(os.environ["I3D_TRACE_INPUT"], i=True, type="GIANTS I3D")
             log("IMPORT DONE (translator)")

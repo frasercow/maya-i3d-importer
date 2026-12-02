@@ -9,7 +9,7 @@ import os
 import struct
 import sys
 
-sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "scripts"))
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "modules", "giants_i3d_importer", "scripts"))
 from giants_i3d_importer import i3d_document, i3d_shapes_reader, i3d_shapes_models  # noqa: E402
 
 PHYS = ("static", "dynamic", "kinematic", "compoundChild")

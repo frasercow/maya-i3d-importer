@@ -11,7 +11,7 @@ import maya.standalone
 maya.standalone.initialize()
 import maya.cmds as cmds
 
-sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "scripts"))
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "modules", "giants_i3d_importer", "scripts"))
 from giants_i3d_importer import importer, mesh_builder, materials  # noqa: E402
 
 trace = open(sys.argv[2], "w", encoding="utf-8")

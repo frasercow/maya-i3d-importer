@@ -15,7 +15,7 @@ import re
 import sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-sys.path.insert(0, os.path.join(HERE, "..", "scripts"))
+sys.path.insert(0, os.path.join(HERE, "..", "modules", "giants_i3d_importer", "scripts"))
 
 from giants_i3d_importer import i3d_document, i3d_shapes_reader, i3d_shapes_models  # noqa: E402
 

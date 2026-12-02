@@ -6,7 +6,7 @@ maya.standalone.initialize()
 import maya.cmds as cmds
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-cmds.loadPlugin(os.path.join(HERE, "..", "plug-ins", "giantsI3DImport.py"))
+cmds.loadPlugin(os.path.join(HERE, "..", "modules", "giants_i3d_importer", "plug-ins", "giantsI3DImport.py"))
 print("translators:", [t for t in cmds.translator(q=True, list=True) if "GIANTS" in t])
 cmds.file(sys.argv[1], i=True, type="GIANTS I3D", force=True)
 print("meshes:", len(cmds.ls(type="mesh")), "joints:", len(cmds.ls(type="joint")),

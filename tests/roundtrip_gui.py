@@ -12,7 +12,7 @@ import maya.cmds as cmds
 import maya.utils
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-sys.path.insert(0, os.path.join(HERE, "..", "scripts"))
+sys.path.insert(0, os.path.join(HERE, "..", "modules", "giants_i3d_importer", "scripts"))
 sys.path.insert(0, HERE)
 
 

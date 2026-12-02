@@ -14,7 +14,10 @@ Made by **FraserCow Modding** –
 Built on the `.i3d.shapes` decoder of the
 [Blender i3d Importer](https://github.com/nadine-brinkmann/blender-i3d-importer) by
 Nadine Brinkmann, itself based on Donkie's
-[I3DShapesTool](https://github.com/Donkie/I3DShapesTool). See [Credits](#credits).
+[I3DShapesTool](https://github.com/Donkie/I3DShapesTool). Developed with
+[Claude Code](https://claude.com/claude-code). See [Credits](#credits).
+
+![A Farming Simulator 25 implement imported into Maya with its game materials, and the GIANTS I3D menu](docs/screenshot.webp)
 
 ## Requirements
 * Autodesk Maya 2027 (Windows)
@@ -22,13 +25,14 @@ Nadine Brinkmann, itself based on Donkie's
 * The [GIANTS Maya exporter](https://gdn.giants-software.com/) 10.0.x for re-exporting
 
 ## Install
-1. Download or clone this repository, e.g. to `C:\maya_i3d_importer`.
-2. Copy `giants_i3d_importer.mod` into `Documents\maya\modules\` (create the folder if
-   needed) and change the last `.` on its single line to the full path of the
-   repository folder, e.g.
-   `+ MAYAVERSION:2027 PLATFORM:win64 giants_i3d_importer 0.1.0 C:/maya_i3d_importer`.
-3. Start Maya → Windows → Settings/Preferences → Plug-in Manager → tick
-   **Loaded** and **Auto load** for `giantsI3DImport.py`.
+1. Download the repository (**Code → Download ZIP**) and unzip it.
+2. Drag the **`modules`** folder from it into **`Documents\maya\`**. If you already
+   have a `modules` folder there, let Windows merge them. You should end up with
+   `Documents\maya\modules\giants_i3d_importer.mod` next to a
+   `Documents\maya\modules\giants_i3d_importer\` folder.
+3. Start Maya → **Windows → Settings/Preferences → Plug-in Manager** → find
+   `giantsI3DImport.py` and tick **Loaded** and **Auto load** (one time only; Maya
+   remembers it).
 4. The Farming Simulator 25 folder (needed for game shaders and `$data/...`
    textures) is found automatically: from the GIANTS exporter's game path setting,
    then from your Steam libraries. To override it use
@@ -104,6 +108,10 @@ hoses, vertex colours, 3 UV sets, splines and many collision setups.
   …) have no viewport version from GIANTS; they import as phong + `customShader`
   attributes, the same setup the exporter UI uses, and export unchanged.
 * GLSL materials only build with a viewport (not in `mayapy` batch mode).
+* When a mod contains instanced meshes (several nodes sharing one mesh), Maya's own
+  interface scripts may print `Error: Error while parsing arguments.` once per instance
+  right after File → Import. It comes from Maya, not the importer, and does not affect
+  the imported scene or the export.
 
 Unmapped XML attributes are listed in the import report but not added to the scene,
 because any extra attribute would be exported as a UserAttribute.
@@ -122,7 +130,9 @@ Test output goes to `tests/out/`, which is git-ignored: never commit mods or gam
 assets.
 
 ## Credits
-* **FraserCow Modding** – Maya importer.
+* **FraserCow Modding** – Maya importer, developed with
+  [Claude Code](https://claude.com/claude-code) (Anthropic's AI coding assistant),
+  which wrote most of the code and its round-trip test tools.
   [YouTube](https://www.youtube.com/@FraserCow) ·
   [Facebook](https://www.facebook.com/frasercowmodding/) ·
   [itch.io](https://frasercowmodding.itch.io/) ·

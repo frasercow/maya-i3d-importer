@@ -312,7 +312,9 @@ class _Importer(object):
         if existing is not None:
             # Same shapeId used again -> Maya instance (exports as shared shape).
             shape_path, info = existing
-            cmds.parent(shape_path.fullPathName(), path, add=True, shape=True)
+            # Instance through the API: 'cmds.parent -addObject' during File > Import
+            # makes Maya's own UI scripts print "Error while parsing arguments".
+            om.MFnDagNode(obj).addChild(shape_path.node(), om.MFnDagNode.kNextPos, True)
             inst_shape = None
             for s in cmds.listRelatives(path, shapes=True, fullPath=True) or []:
                 if om.MSelectionList().add(s).getDependNode(0) == shape_path.node():

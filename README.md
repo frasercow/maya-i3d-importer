@@ -11,11 +11,12 @@ Made by **FraserCow Modding** –
 [itch.io](https://frasercowmodding.itch.io/) ·
 [Patreon](https://www.patreon.com/cw/FraserCowModding)
 
-Built on the `.i3d.shapes` decoder of the
+This Maya importer was developed by FraserCow Modding with
+[Claude Code](https://claude.com/claude-code). It is built on the `.i3d.shapes`
+decoder of the
 [Blender i3d Importer](https://github.com/nadine-brinkmann/blender-i3d-importer) by
 Nadine Brinkmann, itself based on Donkie's
-[I3DShapesTool](https://github.com/Donkie/I3DShapesTool). Developed with
-[Claude Code](https://claude.com/claude-code). See [Credits](#credits).
+[I3DShapesTool](https://github.com/Donkie/I3DShapesTool). See [Credits](#credits).
 
 ![A Farming Simulator 25 implement imported into Maya with its game materials, and the GIANTS I3D menu](docs/screenshot.webp)
 

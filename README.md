@@ -16,7 +16,7 @@ This Maya importer was developed by FraserCow Modding with
 Nadine Brinkmann's
 [Blender i3d Importer](https://github.com/nadine-brinkmann/blender-i3d-importer),
 which also served as the reference for handling merge groups, merge children and i3d
-attributes. Her decoder is a Python port of Donkie's
+attributes. Nadine's decoder is a Python port of Donkie's
 [I3DShapesTool](https://github.com/Donkie/I3DShapesTool). See [Credits](#credits).
 
 ![A Farming Simulator 25 implement imported into Maya with its game materials, and the GIANTS I3D menu](docs/screenshot.webp)
@@ -145,9 +145,9 @@ assets.
   (GPL-3.0):
   * the complete `.i3d.shapes` decoder used by this importer
     (`i3d_shapes_reader.py`, `i3d_shapes_models.py`, `_cipher_keys.py`), including
-    her own fixes for FS22 padding, FS25 material slot names, tree shapes and
+    Nadine's own fixes for FS22 padding, FS25 material slot names, tree shapes and
     merge-group vertex spaces;
-  * her importer was the reference for splitting merge groups and merge children,
+  * the Blender i3d Importer was the reference for splitting merge groups and merge children,
     reading skin bindings, and mapping GIANTS Editor attribute names to the exporter's.
 * **Daniel Hultgren (Donkie)** – [I3DShapesTool](https://github.com/Donkie/I3DShapesTool)
   (MIT): the original C# `.i3d.shapes` decoder that Nadine's Python decoder is ported from.

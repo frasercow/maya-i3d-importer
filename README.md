@@ -12,10 +12,11 @@ Made by **FraserCow Modding** –
 [Patreon](https://www.patreon.com/cw/FraserCowModding)
 
 This Maya importer was developed by FraserCow Modding with
-[Claude Code](https://claude.com/claude-code). It is built on the `.i3d.shapes`
-decoder of the
-[Blender i3d Importer](https://github.com/nadine-brinkmann/blender-i3d-importer) by
-Nadine Brinkmann, itself based on Donkie's
+[Claude Code](https://claude.com/claude-code). Its `.i3d.shapes` decoder comes from
+Nadine Brinkmann's
+[Blender i3d Importer](https://github.com/nadine-brinkmann/blender-i3d-importer),
+which also served as the reference for handling merge groups, merge children and i3d
+attributes. Her decoder is a Python port of Donkie's
 [I3DShapesTool](https://github.com/Donkie/I3DShapesTool). See [Credits](#credits).
 
 ![A Farming Simulator 25 implement imported into Maya with its game materials, and the GIANTS I3D menu](docs/screenshot.webp)
@@ -141,10 +142,15 @@ assets.
   [itch.io](https://frasercowmodding.itch.io/) ·
   [Patreon](https://www.patreon.com/cw/FraserCowModding)
 * **Nadine Brinkmann** – [Blender i3d Importer](https://github.com/nadine-brinkmann/blender-i3d-importer)
-  (GPL-3.0): the `.i3d.shapes` reader used here and much of the know-how about
-  skinning, merge groups and the i3d format.
+  (GPL-3.0):
+  * the complete `.i3d.shapes` decoder used by this importer
+    (`i3d_shapes_reader.py`, `i3d_shapes_models.py`, `_cipher_keys.py`), including
+    her own fixes for FS22 padding, FS25 material slot names, tree shapes and
+    merge-group vertex spaces;
+  * her importer was the reference for splitting merge groups and merge children,
+    reading skin bindings, and mapping GIANTS Editor attribute names to the exporter's.
 * **Daniel Hultgren (Donkie)** – [I3DShapesTool](https://github.com/Donkie/I3DShapesTool)
-  (MIT): the original `.i3d.shapes` decoder.
+  (MIT): the original C# `.i3d.shapes` decoder that Nadine's Python decoder is ported from.
 
 Farming Simulator, GIANTS Editor and the GIANTS Maya exporter are products of GIANTS
 Software GmbH. This project is not affiliated with or endorsed by GIANTS Software and

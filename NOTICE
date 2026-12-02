@@ -8,11 +8,13 @@ This software is derived from, and includes code from, the projects below.
 Blender i3d Importer
 ================================================================================
 
-The .i3d.shapes reader (scripts/giants_i3d_importer/i3d_shapes_reader.py,
-i3d_shapes_models.py and _cipher_keys.py) is taken from the Blender i3d
-Importer, and much of this importer's handling of skinning, merge groups,
-merge children, material slot names and attribute mapping follows the
-approach worked out there.
+The complete .i3d.shapes decoder (modules/giants_i3d_importer/scripts/
+giants_i3d_importer/i3d_shapes_reader.py, i3d_shapes_models.py and
+_cipher_keys.py) is taken from the Blender i3d Importer, including its own
+fixes for FS22 padding, FS25 material slot names, tree shapes and merge-group
+vertex spaces. The Blender importer was also the reference for this importer's
+splitting of merge groups and merge children, reading of skin bindings, and
+mapping of GIANTS Editor attribute names to the exporter's.
 
 Original project:
     Blender i3d Importer
@@ -24,8 +26,9 @@ Original project:
 I3DShapesTool
 ================================================================================
 
-The .i3d.shapes decoder above is itself a Python port of the C# decoder logic
-from the I3DShapesTool project.
+The Blender importer's .i3d.shapes decoder above is a Python port of the C#
+decoder logic from the I3DShapesTool project. No I3DShapesTool code is used
+directly.
 
 Original project:
     I3DShapesTool

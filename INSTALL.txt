@@ -1,0 +1,31 @@
+GIANTS I3D importer for Maya 2027 (Farming Simulator 25)
+=======================================================
+
+Install
+-------
+1. Drag the "modules" folder from this ZIP into your Documents\maya\ folder.
+   If a "modules" folder already exists there, let Windows merge them.
+   You should end up with:
+       Documents\maya\modules\giants_i3d_importer.mod
+       Documents\maya\modules\giants_i3d_importer\
+2. Start Maya 2027 -> Windows -> Settings/Preferences -> Plug-in Manager.
+   Find giantsI3DImport.py and tick "Loaded" and "Auto load" (one time only).
+3. Import with File -> Import... (file type "GIANTS I3D") or the new
+   "GIANTS I3D" menu -> Import i3d...
+
+The Farming Simulator 25 folder is found automatically (from the GIANTS Maya
+exporter's game path, or your Steam libraries). To set it yourself use
+GIANTS I3D -> Importer settings...
+
+Set Maya's working units to metres before importing. Re-export with the
+official GIANTS Maya exporter (10.0.x).
+
+Update
+------
+Delete Documents\maya\modules\giants_i3d_importer\ and
+giants_i3d_importer.mod, then install the new version the same way.
+
+Full documentation, known differences and credits:
+https://github.com/frasercow/maya-i3d-importer
+
+Licensed under the GNU GPL v3.0 (see LICENSE). Credits in NOTICE.

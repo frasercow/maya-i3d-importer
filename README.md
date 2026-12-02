@@ -25,7 +25,9 @@ Nadine Brinkmann, itself based on Donkie's
 * The [GIANTS Maya exporter](https://gdn.giants-software.com/) 10.0.x for re-exporting
 
 ## Install
-1. Download the repository (**Code → Download ZIP**) and unzip it.
+1. Download the latest **`giants_i3d_importer_maya2027_vX.Y.Z.zip`** from the
+   [**Releases** page](https://github.com/frasercow/maya-i3d-importer/releases/latest)
+   and unzip it.
 2. Drag the **`modules`** folder from it into **`Documents\maya\`**. If you already
    have a `modules` folder there, let Windows merge them. You should end up with
    `Documents\maya\modules\giants_i3d_importer.mod` next to a
